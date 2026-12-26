@@ -1,14 +1,5 @@
 # Projeto Caça-Palavras
 
-- Identificação 
-
-
-
-Aluno(a): Vitória Bandeira Silva
-Disciplina: Programação de Computadores 1 
-Professor: Daniel Saad Nogueira Nunes 
-
-
 
 - Descrição do Projeto
 
