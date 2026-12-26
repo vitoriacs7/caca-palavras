@@ -1,15 +1,11 @@
-# Projeto Caça-Palavras
+# Caça-Palavras
 
-
-- Descrição do Projeto
-
-Este projeto implementa um sistema em linguagem C para encontrar palavras escondidas em um Caça-Palavras.
+Projeto desenvolvido em linguagem C para a disciplina de Programação de Computadores I.
 
 O sistema segue as boas práticas de modularização. O programa é projetado para:
 1.  Ler a dimensão da matriz, a quantidade de palavras e a matriz a partir da entrada padrão 
 2.  Buscar palavras em todas as direções e orientações (vertical, horizontal e diagonal)
 3.  Imprimir a saída na ordem da entrada, garantindo a formatação exigida: `PALAVRA (linha,coluna) (linha,coluna)...` sem espaços ao final e com os índices ordenados (menor linha para a maior, e menor coluna para a maior).
-
 
 
 - Instruções de Compilação e Execução
